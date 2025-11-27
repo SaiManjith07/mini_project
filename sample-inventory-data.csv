@@ -1,0 +1,170 @@
+productName,quantity,sellingPrice,costPrice,category,supplier,lastRestocked,minStockLevel,imageUrl
+Samsung Galaxy S24 Ultra,75,120000,95000,Mobile Phones,Samsung Electronics,2025-01-15,5,https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop
+Samsung Galaxy S24 Pro Ultra,60,140000,115000,Mobile Phones,Samsung Electronics,2025-01-15,3,https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop
+Samsung Galaxy S24 Pro,70,130000,105000,Mobile Phones,Samsung Electronics,2025-01-15,4,https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop
+iPhone 15 Pro Max,65,135000,110000,Mobile Phones,Apple India,2025-01-14,3,https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=400&h=300&fit=crop
+OnePlus 12 Pro,70,75000,60000,Mobile Phones,OnePlus India,2025-01-16,4,https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop
+Xiaomi Redmi Note 13 Pro,85,25000,18000,Mobile Phones,Xiaomi India,2025-01-15,8,https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop
+Vivo V30 Pro,80,45000,35000,Mobile Phones,Vivo India,2025-01-14,6,https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop
+Oppo Find X7 Ultra,60,85000,70000,Mobile Phones,Oppo India,2025-01-16,3,https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop
+Realme GT 5 Pro,70,40000,30000,Mobile Phones,Realme India,2025-01-15,5,https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop
+Nothing Phone 2a,55,25000,18000,Mobile Phones,Nothing India,2025-01-14,3,https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop
+MacBook Air M3,60,95000,80000,Laptops,Apple India,2025-01-15,2,https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop
+MacBook Pro M3 Pro,55,180000,150000,Laptops,Apple India,2025-01-14,1,https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop
+Dell XPS 13,65,120000,95000,Laptops,Dell India,2025-01-16,2,https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop
+HP Pavilion Plus,70,75000,60000,Laptops,HP India,2025-01-15,3,https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop
+Lenovo ThinkPad X1,60,110000,90000,Laptops,Lenovo India,2025-01-14,2,https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop
+ASUS ROG Strix G15,65,95000,75000,Gaming Laptops,ASUS India,2025-01-16,2,https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop
+MSI Gaming Laptop,55,85000,70000,Gaming Laptops,MSI India,2025-01-15,1,https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop
+iPad Air M2,70,55000,45000,Tablets,Apple India,2025-01-14,4,https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400&h=300&fit=crop
+iPad Pro M2,60,85000,70000,Tablets,Apple India,2025-01-15,2,https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400&h=300&fit=crop
+Samsung Galaxy Tab S9,75,65000,50000,Tablets,Samsung Electronics,2025-01-16,3,https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400&h=300&fit=crop
+Lenovo Tab P11 Pro,70,35000,25000,Tablets,Lenovo India,2025-01-14,4,https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400&h=300&fit=crop
+Sony WH-1000XM5 Headphones,80,25000,18000,Headphones,Sony India,2025-01-15,5,https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop
+AirPods Pro 2,30,25000,20000,Earbuds,Apple India,2025-01-14,6,https://images.unsplash.com/photo-1606220588913-b3aacb4d4f46?w=400&h=300&fit=crop
+Samsung Galaxy Buds Pro,22,18000,12000,Earbuds,Samsung Electronics,2025-01-16,4,https://images.unsplash.com/photo-1606220588913-b3aacb4d4f46?w=400&h=300&fit=crop
+OnePlus Buds Pro 2,20,12000,8000,Earbuds,OnePlus India,2025-01-15,4,https://images.unsplash.com/photo-1606220588913-b3aacb4d4f46?w=400&h=300&fit=crop
+Boat Airdopes 131,40,1500,800,Earbuds,Boat India,2025-01-14,10,https://images.unsplash.com/photo-1606220588913-b3aacb4d4f46?w=400&h=300&fit=crop
+JBL Tune 760NC Headphones,18,8000,5000,Headphones,JBL India,2025-01-16,4,https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop
+Samsung 55" QLED TV,8,85000,70000,Televisions,Samsung Electronics,2025-01-15,2,https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400&h=300&fit=crop
+LG 65" OLED TV,6,120000,100000,Televisions,LG India,2025-01-14,1,https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400&h=300&fit=crop
+Sony 43" Smart TV,12,45000,35000,Televisions,Sony India,2025-01-16,3,https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400&h=300&fit=crop
+OnePlus 50" Smart TV,10,35000,25000,Televisions,OnePlus India,2025-01-15,2,https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400&h=300&fit=crop
+Mi 32" Smart TV,15,18000,12000,Televisions,Xiaomi India,2025-01-14,4,https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400&h=300&fit=crop
+Samsung Front Load Washing Machine,8,45000,35000,Home Appliances,Samsung Electronics,2025-01-16,2,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+LG Top Load Washing Machine,10,35000,25000,Home Appliances,LG India,2025-01-15,2,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Whirlpool Semi-Automatic Washing Machine,12,18000,12000,Home Appliances,Whirlpool India,2025-01-14,3,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Samsung Frost-Free Refrigerator,6,55000,45000,Home Appliances,Samsung Electronics,2025-01-16,1,https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=400&h=300&fit=crop
+LG Side-by-Side Refrigerator,4,75000,60000,Home Appliances,LG India,2025-01-15,1,https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=400&h=300&fit=crop
+Haier Single Door Refrigerator,8,25000,18000,Home Appliances,Haier India,2025-01-14,2,https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=400&h=300&fit=crop
+Samsung Microwave Oven,15,18000,12000,Home Appliances,Samsung Electronics,2025-01-16,3,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+LG Convection Microwave,12,25000,18000,Home Appliances,LG India,2025-01-15,2,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Panasonic Microwave Oven,10,15000,10000,Home Appliances,Panasonic India,2025-01-14,2,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Samsung Air Conditioner 1.5 Ton,8,35000,25000,Home Appliances,Samsung Electronics,2025-01-16,2,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+LG Air Conditioner 1 Ton,10,28000,20000,Home Appliances,LG India,2025-01-15,2,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Daikin Air Conditioner 2 Ton,6,45000,35000,Home Appliances,Daikin India,2025-01-14,1,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Philips Air Purifier,20,12000,8000,Home Appliances,Philips India,2025-01-16,4,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Dyson Vacuum Cleaner,8,25000,18000,Home Appliances,Dyson India,2025-01-15,2,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Eureka Forbes Vacuum Cleaner,12,8000,5000,Home Appliances,Eureka Forbes,2025-01-14,3,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Samsung Smart Watch Galaxy Watch 6,25,25000,18000,Smart Watches,Samsung Electronics,2025-01-16,5,https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop
+Apple Watch Series 9,20,35000,28000,Smart Watches,Apple India,2025-01-15,4,https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop
+OnePlus Watch 2,15,15000,10000,Smart Watches,OnePlus India,2025-01-14,3,https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop
+Amazfit GTR 4,18,12000,8000,Smart Watches,Amazfit India,2025-01-16,4,https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop
+Fire-Boltt Smart Watch,30,3000,1500,Smart Watches,Fire-Boltt India,2025-01-15,6,https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop
+Canon EOS R5 Camera,4,250000,200000,Cameras,Canon India,2025-01-16,1,https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=400&h=300&fit=crop
+Sony A7 IV Camera,6,180000,150000,Cameras,Sony India,2025-01-15,1,https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=400&h=300&fit=crop
+Nikon Z6 II Camera,5,150000,120000,Cameras,Nikon India,2025-01-14,1,https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=400&h=300&fit=crop
+GoPro Hero 12,12,45000,35000,Action Cameras,GoPro India,2025-01-16,2,https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=400&h=300&fit=crop
+DJI Mini 4 Pro Drone,8,120000,95000,Drones,DJI India,2025-01-15,2,https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=400&h=300&fit=crop
+DJI Air 3 Drone,6,150000,120000,Drones,DJI India,2025-01-14,1,https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=400&h=300&fit=crop
+Sony PlayStation 5,15,55000,45000,Gaming Consoles,Sony India,2025-01-16,3,https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=400&h=300&fit=crop
+Microsoft Xbox Series X,12,50000,40000,Gaming Consoles,Microsoft India,2025-01-15,2,https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=400&h=300&fit=crop
+Nintendo Switch OLED,20,35000,28000,Gaming Consoles,Nintendo India,2025-01-14,4,https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=400&h=300&fit=crop
+Steam Deck,8,45000,35000,Gaming Consoles,Valve India,2025-01-16,2,https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=400&h=300&fit=crop
+Logitech MX Master 3S Mouse,25,8000,5000,Computer Accessories,Logitech India,2025-01-15,5,https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400&h=300&fit=crop
+Razer DeathAdder V3 Mouse,20,6000,4000,Gaming Accessories,Razer India,2025-01-14,4,https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400&h=300&fit=crop
+Corsair K70 RGB Keyboard,15,12000,8000,Gaming Accessories,Corsair India,2025-01-16,3,https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=400&h=300&fit=crop
+Keychron K8 Keyboard,18,8000,5000,Computer Accessories,Keychron India,2025-01-15,4,https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=400&h=300&fit=crop
+Samsung 27" Monitor,12,25000,18000,Monitors,Samsung Electronics,2025-01-14,2,https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400&h=300&fit=crop
+LG 24" Monitor,15,18000,12000,Monitors,LG India,2025-01-16,3,https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400&h=300&fit=crop
+ASUS 32" Gaming Monitor,8,35000,25000,Gaming Monitors,ASUS India,2025-01-15,2,https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400&h=300&fit=crop
+Dell UltraSharp 27" Monitor,10,30000,22000,Monitors,Dell India,2025-01-14,2,https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400&h=300&fit=crop
+JBL Charge 5 Speaker,30,12000,8000,Speakers,JBL India,2025-01-16,6,https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop
+Sony SRS-XB43 Speaker,25,15000,10000,Speakers,Sony India,2025-01-15,5,https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop
+Bose SoundLink Speaker,20,18000,12000,Speakers,Bose India,2025-01-14,4,https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop
+Marshall Acton III Speaker,15,25000,18000,Speakers,Marshall India,2025-01-16,3,https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop
+Anker PowerCore 20000 Power Bank,40,3000,1800,Power Banks,Anker India,2025-01-15,8,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+Mi Power Bank 3i,35,2000,1200,Power Banks,Xiaomi India,2025-01-14,7,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+Samsung Wireless Power Bank,25,4000,2500,Power Banks,Samsung Electronics,2025-01-16,5,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+Ambrane Power Bank,30,1500,800,Power Banks,Ambrane India,2025-01-15,6,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+Belkin Wireless Charger,25,2500,1500,Chargers,Belkin India,2025-01-14,5,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+Anker Wireless Charger,30,2000,1200,Chargers,Anker India,2025-01-16,6,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+Samsung Wireless Charger,20,3000,1800,Chargers,Samsung Electronics,2025-01-15,4,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+Apple MagSafe Charger,15,4000,2500,Chargers,Apple India,2025-01-14,3,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+Spigen Phone Case iPhone 15,50,1500,800,Phone Cases,Spigen India,2025-01-16,10,https://images.unsplash.com/photo-1615663245857-ac93bb7c39e2?w=400&h=300&fit=crop
+OtterBox Phone Case Samsung,40,2000,1200,Phone Cases,OtterBox India,2025-01-15,8,https://images.unsplash.com/photo-1615663245857-ac93bb7c39e2?w=400&h=300&fit=crop
+Ringke Phone Case OnePlus,35,1200,700,Phone Cases,Ringke India,2025-01-14,7,https://images.unsplash.com/photo-1615663245857-ac93bb7c39e2?w=400&h=300&fit=crop
+ESR Phone Case Xiaomi,45,800,400,Phone Cases,ESR India,2025-01-16,9,https://images.unsplash.com/photo-1615663245857-ac93bb7c39e2?w=400&h=300&fit=crop
+Tempered Glass Screen Protector,100,300,150,Screen Protectors,Protection Plus,2025-01-15,20,https://images.unsplash.com/photo-1615663245857-ac93bb7c39e2?w=400&h=300&fit=crop
+Privacy Screen Protector,80,500,300,Screen Protectors,Privacy Guard,2025-01-14,16,https://images.unsplash.com/photo-1615663245857-ac93bb7c39e2?w=400&h=300&fit=crop
+Blue Light Screen Protector,60,400,200,Screen Protectors,Eye Care Plus,2025-01-16,12,https://images.unsplash.com/photo-1615663245857-ac93bb7c39e2?w=400&h=300&fit=crop
+SanDisk 128GB MicroSD Card,50,1200,800,Memory Cards,SanDisk India,2025-01-15,10,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+Samsung 256GB MicroSD Card,30,2000,1200,Memory Cards,Samsung Electronics,2025-01-14,6,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+Kingston 64GB USB Drive,40,800,500,USB Drives,Kingston India,2025-01-16,8,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+SanDisk 128GB USB Drive,25,1200,800,USB Drives,SanDisk India,2025-01-15,5,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+TP-Link WiFi Router,20,3000,2000,Networking,TP-Link India,2025-01-14,4,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+Netgear WiFi Router,15,4000,2500,Networking,Netgear India,2025-01-16,3,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+D-Link WiFi Extender,18,2000,1200,Networking,D-Link India,2025-01-15,4,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+Mi WiFi Router,25,2500,1500,Networking,Xiaomi India,2025-01-14,5,https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop
+Logitech C920 Webcam,30,6000,4000,Webcams,Logitech India,2025-01-16,6,https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=400&h=300&fit=crop
+Razer Kiyo Webcam,20,8000,5000,Gaming Webcams,Razer India,2025-01-15,4,https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=400&h=300&fit=crop
+Sony Alpha Webcam,15,12000,8000,Webcams,Sony India,2025-01-14,3,https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=400&h=300&fit=crop
+Blue Yeti Microphone,25,12000,8000,Microphones,Blue India,2025-01-16,5,https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=400&h=300&fit=crop
+HyperX QuadCast Microphone,20,10000,6500,Gaming Microphones,HyperX India,2025-01-15,4,https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=400&h=300&fit=crop
+Rode PodMic Microphone,15,8000,5000,Microphones,Rode India,2025-01-14,3,https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=400&h=300&fit=crop
+Herman Miller Aeron Chair,8,120000,95000,Office Furniture,Herman Miller India,2025-01-16,2,https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop
+Steelcase Leap Chair,10,80000,60000,Office Furniture,Steelcase India,2025-01-15,2,https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop
+IKEA Markus Chair,15,15000,10000,Office Furniture,IKEA India,2025-01-14,3,https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop
+Amazon Basics Office Chair,20,8000,5000,Office Furniture,Amazon India,2025-01-16,4,https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop
+IKEA Bekant Desk,12,12000,8000,Office Furniture,IKEA India,2025-01-15,2,https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop
+Amazon Basics Desk,18,6000,4000,Office Furniture,Amazon India,2025-01-14,4,https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop
+FlexiSpot Standing Desk,8,25000,18000,Office Furniture,FlexiSpot India,2025-01-16,2,https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop
+BenQ Monitor Light Bar,25,8000,5000,Office Accessories,BenQ India,2025-01-15,5,https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop
+Philips Hue Light Strip,20,6000,4000,Smart Lighting,Philips India,2025-01-14,4,https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop
+Nanoleaf Light Panels,15,12000,8000,Smart Lighting,Nanoleaf India,2025-01-16,3,https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop
+LIFX Smart Bulb,30,3000,2000,Smart Lighting,LIFX India,2025-01-15,6,https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop
+Amazon Echo Dot,40,4000,2500,Smart Speakers,Amazon India,2025-01-14,8,https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop
+Google Nest Mini,35,3500,2200,Smart Speakers,Google India,2025-01-16,7,https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop
+Apple HomePod Mini,25,10000,7000,Smart Speakers,Apple India,2025-01-15,5,https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop
+Amazon Echo Show 8,20,12000,8000,Smart Displays,Amazon India,2025-01-14,4,https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop
+Google Nest Hub,18,8000,5000,Smart Displays,Google India,2025-01-16,4,https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop
+Ring Video Doorbell,15,15000,10000,Smart Home,Ring India,2025-01-15,3,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Arlo Security Camera,12,18000,12000,Security Cameras,Arlo India,2025-01-14,2,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Wyze Security Camera,25,3000,1800,Security Cameras,Wyze India,2025-01-16,5,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+TP-Link Smart Plug,30,1500,800,Smart Home,TP-Link India,2025-01-15,6,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Philips Hue Smart Plug,20,2500,1500,Smart Home,Philips India,2025-01-14,4,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Nest Learning Thermostat,8,18000,12000,Smart Home,Nest India,2025-01-16,2,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Ecobee Smart Thermostat,6,15000,10000,Smart Home,Ecobee India,2025-01-15,1,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Roomba i7+ Robot Vacuum,10,45000,35000,Robot Vacuums,iRobot India,2025-01-14,2,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Dyson V15 Detect Vacuum,8,35000,25000,Vacuum Cleaners,Dyson India,2025-01-16,2,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Shark Navigator Vacuum,12,15000,10000,Vacuum Cleaners,Shark India,2025-01-15,3,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Instant Pot Duo,20,8000,5000,Kitchen Appliances,Instant Pot India,2025-01-14,4,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Ninja Food Processor,15,12000,8000,Kitchen Appliances,Ninja India,2025-01-16,3,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Vitamix Blender,8,25000,18000,Kitchen Appliances,Vitamix India,2025-01-15,2,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+KitchenAid Stand Mixer,6,35000,25000,Kitchen Appliances,KitchenAid India,2025-01-14,1,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Breville Espresso Machine,4,45000,35000,Kitchen Appliances,Breville India,2025-01-16,1,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+De'Longhi Coffee Maker,10,15000,10000,Kitchen Appliances,De'Longhi India,2025-01-15,2,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Keurig Coffee Maker,12,8000,5000,Kitchen Appliances,Keurig India,2025-01-14,3,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Philips Air Fryer,18,12000,8000,Kitchen Appliances,Philips India,2025-01-16,4,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Ninja Air Fryer,15,10000,6500,Kitchen Appliances,Ninja India,2025-01-15,3,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Cuisinart Toaster Oven,20,6000,4000,Kitchen Appliances,Cuisinart India,2025-01-14,4,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Hamilton Beach Slow Cooker,25,4000,2500,Kitchen Appliances,Hamilton Beach India,2025-01-16,5,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Crock-Pot Slow Cooker,22,3500,2200,Kitchen Appliances,Crock-Pot India,2025-01-15,4,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Zojirushi Rice Cooker,15,8000,5000,Kitchen Appliances,Zojirushi India,2025-01-14,3,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Tiger Rice Cooker,18,6000,4000,Kitchen Appliances,Tiger India,2025-01-16,4,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Panasonic Rice Cooker,20,5000,3000,Kitchen Appliances,Panasonic India,2025-01-15,4,https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=400&h=300&fit=crop
+Oral-B Electric Toothbrush,30,4000,2500,Personal Care,Oral-B India,2025-01-14,6,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Philips Sonicare Toothbrush,25,6000,4000,Personal Care,Philips India,2025-01-16,5,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Braun Electric Shaver,20,8000,5000,Personal Care,Braun India,2025-01-15,4,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Philips Electric Shaver,18,10000,6500,Personal Care,Philips India,2025-01-14,4,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Dyson Hair Dryer,15,18000,12000,Personal Care,Dyson India,2025-01-16,3,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Revlon Hair Dryer,22,4000,2500,Personal Care,Revlon India,2025-01-15,4,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Conair Hair Straightener,25,3000,1800,Personal Care,Conair India,2025-01-14,5,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+BaByliss Hair Curler,20,2500,1500,Personal Care,BaByliss India,2025-01-16,4,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Fitbit Charge 5,35,12000,8000,Fitness Trackers,Fitbit India,2025-01-15,7,https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop
+Garmin Venu 2,25,18000,12000,Fitness Trackers,Garmin India,2025-01-14,5,https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop
+Polar Ignite 3,20,15000,10000,Fitness Trackers,Polar India,2025-01-16,4,https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop
+Xiaomi Mi Band 7,40,3000,1800,Fitness Trackers,Xiaomi India,2025-01-15,8,https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop
+Amazfit Band 7,30,2500,1500,Fitness Trackers,Amazfit India,2025-01-14,6,https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop
+Peloton Bike,4,150000,120000,Exercise Equipment,Peloton India,2025-01-16,1,https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop
+NordicTrack Treadmill,3,120000,95000,Exercise Equipment,NordicTrack India,2025-01-15,1,https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop
+Bowflex Adjustable Dumbbells,6,45000,35000,Exercise Equipment,Bowflex India,2025-01-14,2,https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop
+TRX Suspension Trainer,15,8000,5000,Exercise Equipment,TRX India,2025-01-16,3,https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop
+Yoga Mat Premium,50,2000,1200,Yoga Accessories,Yoga Plus India,2025-01-15,10,https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop
+Resistance Bands Set,40,1500,800,Yoga Accessories,Fitness Pro India,2025-01-14,8,https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop
+Foam Roller,35,1200,700,Yoga Accessories,Recovery Plus India,2025-01-16,7,https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop
+Massage Gun,25,8000,5000,Yoga Accessories,Theragun India,2025-01-15,5,https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop
+Water Bottle Insulated,60,800,400,Water Bottles,Hydro Flask India,2025-01-14,12,https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop
+Stanley Water Bottle,45,1200,700,Water Bottles,Stanley India,2025-01-16,9,https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop
+Contigo Water Bottle,55,600,350,Water Bottles,Contigo India,2025-01-15,11,https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop
+Yeti Water Bottle,30,2000,1200,Water Bottles,Yeti India,2025-01-14,6,https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop

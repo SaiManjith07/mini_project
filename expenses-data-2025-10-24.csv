@@ -1,0 +1,50 @@
+category,amount,description,date,vendor,paymentMethod,imageUrl
+Rent,150000,Monthly store rent - Prime location,2025-10-24,Reliance Real Estate,Cheque,https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&h=300&fit=crop
+Utilities,46000,Electricity bill for store operations,2025-10-24,Tata Power,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Utilities,12500,Internet and broadband services,2025-10-24,Airtel Broadband,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Utilities,8000,Water bill,2025-10-24,Municipal Corporation,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Utilities,16000,Air conditioning maintenance,2025-10-24,HVAC Services,Credit Card,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Staff Salaries,250000,Monthly staff salaries,2025-10-24,Payroll Account,Bank Transfer,https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop
+Staff Benefits,36000,Employee health insurance,2025-10-24,ICICI Lombard,Bank Transfer,https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop
+Marketing,78000,Google Ads campaign,2025-10-24,Google Ads,Credit Card,https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop
+Marketing,46000,Facebook and Instagram ads,2025-10-24,Meta Ads,Credit Card,https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop
+Marketing,26000,Print advertising in newspapers,2025-10-24,The Times of India,Credit Card,https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop
+Marketing,16000,Radio advertising,2025-10-24,Radio Mirchi,Credit Card,https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop
+Insurance,25000,Store property insurance,2025-10-24,Bajaj Allianz,Bank Transfer,https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=300&fit=crop
+Insurance,15000,Inventory insurance,2025-10-24,HDFC Ergo,Bank Transfer,https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=300&fit=crop
+Insurance,10000,Employee liability insurance,2025-10-24,New India Assurance,Bank Transfer,https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=300&fit=crop
+Software Licenses,36000,Point of Sale system license,2025-10-24,Tally Solutions,Credit Card,https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=300&fit=crop
+Software Licenses,15000,Inventory management software,2025-10-24,SAP,Credit Card,https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=300&fit=crop
+Software Licenses,12000,Accounting software subscription,2025-10-24,QuickBooks,Credit Card,https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=300&fit=crop
+Software Licenses,8000,Email marketing platform,2025-10-24,Mailchimp,Credit Card,https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=300&fit=crop
+Office Supplies,26000,Stationery and office materials,2025-10-24,Office Depot,Credit Card,https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400&h=300&fit=crop
+Office Supplies,16000,Printer paper and ink cartridges,2025-10-24,HP Store,Credit Card,https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400&h=300&fit=crop
+Office Supplies,10500,Cleaning supplies,2025-10-24,Janitorial Supply,Cash,https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400&h=300&fit=crop
+Office Supplies,7000,Kitchen supplies for staff,2025-10-24,Restaurant Supply,Cash,https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400&h=300&fit=crop
+Office Supplies,5000,First aid supplies,2025-10-24,Medical Supply,Cash,https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400&h=300&fit=crop
+Maintenance,20000,Store maintenance and repairs,2025-10-24,Maintenance Services,Credit Card,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Maintenance,15000,Equipment servicing,2025-10-24,Equipment Service Co,Credit Card,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Maintenance,10000,Lighting system maintenance,2025-10-24,Electrical Services,Credit Card,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Security,19000,Security guard services,2025-10-24,Security Services,Bank Transfer,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Security,12500,CCTV system maintenance,2025-10-24,Security Solutions,Credit Card,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Transportation,26000,Delivery vehicle fuel,2025-10-24,Indian Oil Corporation,Credit Card,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Transportation,16000,Vehicle maintenance,2025-10-24,Auto Service Center,Credit Card,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Transportation,9000,Courier services,2025-10-24,Blue Dart,Credit Card,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Professional Services,30000,Legal consultation,2025-10-24,Legal Firm,Bank Transfer,https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop
+Professional Services,20000,Accounting services,2025-10-24,CA Firm,Bank Transfer,https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop
+Professional Services,15000,IT support services,2025-10-24,IT Solutions,Credit Card,https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop
+Training,26000,Staff training programs,2025-10-24,Training Institute,Bank Transfer,https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop
+Training,16000,Product knowledge training,2025-10-24,Manufacturer Training,Bank Transfer,https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop
+Banking,5000,Bank charges and fees,2025-10-24,HDFC Bank,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Banking,3000,Credit card processing fees,2025-10-24,Payment Gateway,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Banking,2000,ATM and transaction fees,2025-10-24,Bank Charges,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Taxes,46000,GST payment,2025-10-24,Tax Department,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Taxes,25000,Professional tax,2025-10-24,Tax Department,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Taxes,15000,TDS payment,2025-10-24,Tax Department,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Telecommunications,8500,Mobile phone bills,2025-10-24,Airtel,Credit Card,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Telecommunications,5000,Landline services,2025-10-24,BSNL,Credit Card,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Miscellaneous,12000,Store decoration and signage,2025-10-24,Design Studio,Credit Card,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Miscellaneous,8000,Gift wrapping materials,2025-10-24,Packaging Store,Cash,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Miscellaneous,5000,Staff refreshments,2025-10-24,Catering Service,Cash,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+Miscellaneous,3000,Charitable donations,2025-10-24,NGO,Cash,https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=400&h=300&fit=crop
+

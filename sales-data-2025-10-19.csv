@@ -1,0 +1,169 @@
+productName,quantitySold,sellingPrice,costPrice,totalRevenue,date,paymentMode,customerName,notes
+Samsung Galaxy S24 Ultra,1,120000,95000,120000,2025-10-19,Credit Card,Mr. Rajesh Kumar,Premium smartphone
+iPhone 15 Pro Max,2,135000,110000,270000,2025-10-19,UPI,Ms. Priya Sharma,Corporate purchase
+OnePlus 12 Pro,2,75000,60000,150000,2025-10-19,Bank Transfer,Mr. Amit Patel,Gaming phone
+Xiaomi Redmi Note 13 Pro,3,25000,18000,75000,2025-10-19,Cash,Mr. Vikram Gupta,Budget smartphone
+Vivo V30 Pro,2,45000,35000,90000,2025-10-19,Credit Card,Ms. Deepika Singh,Mid-range phone
+Oppo Find X7 Ultra,1,85000,70000,85000,2025-10-19,UPI,Mr. Rohit Verma,Premium phone
+Realme GT 5 Pro,3,40000,30000,120000,2025-10-19,Bank Transfer,Ms. Kavita Yadav,Gaming smartphone
+Nothing Phone 2a,2,25000,18000,50000,2025-10-19,Cash,Mr. Arjun Sharma,Trendy phone
+MacBook Air M3,1,95000,80000,95000,2025-10-19,Credit Card,Ms. Sneha Joshi,Student laptop
+MacBook Pro M3 Pro,1,180000,150000,180000,2025-10-19,UPI,Mr. Karan Malhotra,Professional laptop
+Dell XPS 13,1,120000,95000,120000,2025-10-19,Bank Transfer,Ms. Meera Iyer,Business laptop
+HP Pavilion Plus,2,75000,60000,150000,2025-10-19,Cash,Mr. Suresh Yadav,Office laptops
+Lenovo ThinkPad X1,1,110000,90000,110000,2025-10-19,Credit Card,Ms. Anita Reddy,Corporate laptop
+ASUS ROG Strix,1,95000,75000,95000,2025-10-19,UPI,Mr. Ravi Kumar,Gaming laptop
+MSI Gaming Laptop,1,85000,70000,85000,2025-10-19,Bank Transfer,Ms. Pooja Agarwal,Gaming setup
+iPad Air M2,2,55000,45000,110000,2025-10-19,Cash,Mr. Manish Gupta,Tablet collection
+iPad Pro M2,1,85000,70000,85000,2025-10-19,Credit Card,Ms. Shilpa Reddy,Pro tablet
+Samsung Galaxy Tab S9,1,65000,50000,65000,2025-10-19,UPI,Mr. Raj Kumar,Android tablet
+Lenovo Tab P11 Pro,2,35000,25000,70000,2025-10-19,Bank Transfer,Ms. Sunita Patel,Affordable tablet
+Sony WH-1000XM5,3,25000,18000,75000,2025-10-19,Cash,Mr. Vikash Singh,Premium headphones
+AirPods Pro 2,4,25000,20000,100000,2025-10-19,Credit Card,Ms. Neha Sharma,Wireless earbuds
+Samsung Galaxy Buds Pro,3,18000,12000,54000,2025-10-19,UPI,Mr. Rakesh Kumar,Android earbuds
+OnePlus Buds Pro 2,5,12000,8000,60000,2025-10-19,Bank Transfer,Ms. Priya Gupta,Audio accessories
+Boat Airdopes 131,8,1500,800,12000,2025-10-19,Cash,Mr. Amit Kumar,Budget earbuds
+JBL Tune 760NC,4,8000,5000,32000,2025-10-19,Credit Card,Ms. Sarita Singh,Headphones bulk
+Samsung 55" QLED TV,1,85000,70000,85000,2025-10-19,UPI,Mr. Rohit Agarwal,Premium TV
+LG 65" OLED TV,1,120000,100000,120000,2025-10-19,Bank Transfer,Ms. Anjali Verma,OLED TV
+Sony 43" Smart TV,1,45000,35000,45000,2025-10-19,Cash,Mr. Suresh Kumar,Smart TV
+OnePlus 50" Smart TV,2,35000,25000,70000,2025-10-19,Credit Card,Ms. Kavita Reddy,TV upgrade
+Mi 32" Smart TV,2,18000,12000,36000,2025-10-19,UPI,Mr. Rajesh Iyer,Budget TV bulk
+Samsung Front Load Washing Machine,1,45000,35000,45000,2025-10-19,Bank Transfer,Ms. Priya Sharma,Home appliance
+LG Top Load Washing Machine,1,35000,25000,35000,2025-10-19,Cash,Mr. Amit Patel,Washing machine
+Whirlpool Semi-Automatic Washing Machine,2,18000,12000,36000,2025-10-19,Credit Card,Ms. Deepika Singh,Budget washing machine
+Samsung Frost-Free Refrigerator,1,55000,45000,55000,2025-10-19,UPI,Mr. Vikram Gupta,Premium fridge
+LG Side-by-Side Refrigerator,1,75000,60000,75000,2025-10-19,Bank Transfer,Ms. Anita Reddy,Luxury refrigerator
+Haier Single Door Refrigerator,1,25000,18000,25000,2025-10-19,Cash,Mr. Rohit Verma,Budget refrigerator
+Samsung Microwave Oven,2,18000,12000,36000,2025-10-19,Credit Card,Ms. Sneha Joshi,Microwave bulk
+LG Convection Microwave,1,25000,18000,25000,2025-10-19,UPI,Mr. Karan Malhotra,Convection microwave
+Panasonic Microwave Oven,2,15000,10000,30000,2025-10-19,Bank Transfer,Ms. Meera Iyer,Microwave sale
+Samsung Air Conditioner 1.5 Ton,1,35000,25000,35000,2025-10-19,Cash,Mr. Suresh Yadav,AC installation
+LG Air Conditioner 1 Ton,1,28000,20000,28000,2025-10-19,Credit Card,Ms. Kavita Singh,Cooling solution
+Daikin Air Conditioner 2 Ton,1,45000,35000,45000,2025-10-19,UPI,Mr. Arjun Sharma,Premium AC
+Philips Air Purifier,3,12000,8000,36000,2025-10-19,Bank Transfer,Ms. Pooja Agarwal,Air quality
+Dyson Vacuum Cleaner,1,25000,18000,25000,2025-10-19,Cash,Mr. Ravi Kumar,Premium vacuum
+Eureka Forbes Vacuum Cleaner,2,8000,5000,16000,2025-10-19,Credit Card,Ms. Priya Sharma,Vacuum bulk
+Samsung Smart Watch Galaxy Watch 6,2,25000,18000,50000,2025-10-19,UPI,Mr. Amit Patel,Smartwatch sale
+Apple Watch Series 9,1,35000,28000,35000,2025-10-19,Bank Transfer,Ms. Deepika Singh,Premium smartwatch
+OnePlus Watch 2,3,15000,10000,45000,2025-10-19,Cash,Mr. Vikram Gupta,Android smartwatch
+Amazfit GTR 4,3,12000,8000,36000,2025-10-19,Credit Card,Ms. Anita Reddy,Fitness watch
+Fire-Boltt Smart Watch,6,3000,1500,18000,2025-10-19,UPI,Mr. Rohit Verma,Budget smartwatch
+Canon EOS R5 Camera,1,250000,200000,250000,2025-10-19,Bank Transfer,Ms. Sneha Joshi,Professional camera
+Sony A7 IV Camera,1,180000,150000,180000,2025-10-19,Cash,Mr. Karan Malhotra,Mirrorless camera
+Nikon Z6 II Camera,1,150000,120000,150000,2025-10-19,Credit Card,Ms. Meera Iyer,Camera equipment
+GoPro Hero 12,1,45000,35000,45000,2025-10-19,UPI,Mr. Suresh Yadav,Action camera
+DJI Mini 4 Pro Drone,1,120000,95000,120000,2025-10-19,Bank Transfer,Ms. Kavita Singh,Drone sale
+DJI Air 3 Drone,1,150000,120000,150000,2025-10-19,Cash,Mr. Arjun Sharma,Premium drone
+Sony PlayStation 5,1,55000,45000,55000,2025-10-19,Credit Card,Ms. Pooja Agarwal,Gaming console
+Microsoft Xbox Series X,1,50000,40000,50000,2025-10-19,UPI,Mr. Ravi Kumar,Gaming setup
+Nintendo Switch OLED,2,35000,28000,70000,2025-10-19,Bank Transfer,Ms. Priya Sharma,Portable gaming
+Steam Deck,1,45000,35000,45000,2025-10-19,Cash,Mr. Amit Patel,Gaming handheld
+Logitech MX Master 3S Mouse,3,8000,5000,24000,2025-10-19,Credit Card,Ms. Deepika Singh,Office mouse
+Razer DeathAdder V3 Mouse,4,6000,4000,24000,2025-10-19,UPI,Mr. Vikram Gupta,Gaming mouse
+Corsair K70 RGB Keyboard,2,12000,8000,24000,2025-10-19,Bank Transfer,Ms. Anita Reddy,Gaming keyboard
+Keychron K8 Keyboard,3,8000,5000,24000,2025-10-19,Cash,Mr. Rohit Verma,Mechanical keyboard
+Samsung 27" Monitor,1,25000,18000,25000,2025-10-19,Credit Card,Ms. Sneha Joshi,Monitor upgrade
+LG 24" Monitor,2,18000,12000,36000,2025-10-19,UPI,Mr. Karan Malhotra,Monitor bulk
+ASUS 32" Gaming Monitor,1,35000,25000,35000,2025-10-19,Bank Transfer,Ms. Meera Iyer,Gaming monitor
+Dell UltraSharp 27" Monitor,1,30000,22000,30000,2025-10-19,Cash,Mr. Suresh Yadav,Professional monitor
+JBL Charge 5 Speaker,2,12000,8000,24000,2025-10-19,Credit Card,Ms. Kavita Singh,Portable speaker
+Sony SRS-XB43 Speaker,2,15000,10000,30000,2025-10-19,UPI,Mr. Arjun Sharma,Bluetooth speaker
+Bose SoundLink Speaker,1,18000,12000,18000,2025-10-19,Bank Transfer,Ms. Pooja Agarwal,Premium speaker
+Marshall Acton III Speaker,1,25000,18000,25000,2025-10-19,Cash,Mr. Ravi Kumar,Audio equipment
+Anker PowerCore 20000 Power Bank,4,3000,1800,12000,2025-10-19,Credit Card,Ms. Priya Sharma,Power bank bulk
+Mi Power Bank 3i,6,2000,1200,12000,2025-10-19,UPI,Mr. Amit Patel,Power bank sale
+Samsung Wireless Power Bank,3,4000,2500,12000,2025-10-19,Bank Transfer,Ms. Deepika Singh,Wireless charging
+Ambrane Power Bank,5,1500,800,7500,2025-10-19,Cash,Mr. Vikram Gupta,Budget power bank
+Belkin Wireless Charger,4,2500,1500,10000,2025-10-19,Credit Card,Ms. Anita Reddy,Wireless charger
+Anker Wireless Charger,5,2000,1200,10000,2025-10-19,UPI,Mr. Rohit Verma,Charging accessories
+Samsung Wireless Charger,2,3000,1800,6000,2025-10-19,Bank Transfer,Ms. Sneha Joshi,Phone charger
+Apple MagSafe Charger,2,4000,2500,8000,2025-10-19,Cash,Mr. Karan Malhotra,iPhone charger
+Spigen Phone Case iPhone 15,6,1500,800,9000,2025-10-19,Credit Card,Ms. Meera Iyer,Phone protection
+OtterBox Phone Case Samsung,4,2000,1200,8000,2025-10-19,UPI,Mr. Suresh Yadav,Phone case bulk
+Ringke Phone Case OnePlus,5,1200,700,6000,2025-10-19,Bank Transfer,Ms. Kavita Singh,Phone case sale
+ESR Phone Case Xiaomi,8,800,400,6400,2025-10-19,Cash,Mr. Arjun Sharma,Budget phone case
+Tempered Glass Screen Protector,12,300,150,3600,2025-10-19,Credit Card,Ms. Pooja Agarwal,Screen protection
+Privacy Screen Protector,8,500,300,4000,2025-10-19,UPI,Mr. Ravi Kumar,Privacy protection
+Blue Light Screen Protector,6,400,200,2400,2025-10-19,Bank Transfer,Ms. Priya Sharma,Eye protection
+SanDisk 128GB MicroSD Card,4,1200,800,4800,2025-10-19,Cash,Mr. Amit Patel,Memory card
+Samsung 256GB MicroSD Card,2,2000,1200,4000,2025-10-19,Credit Card,Ms. Deepika Singh,High capacity memory
+Kingston 64GB USB Drive,5,800,500,4000,2025-10-19,UPI,Mr. Vikram Gupta,USB storage
+SanDisk 128GB USB Drive,3,1200,800,3600,2025-10-19,Bank Transfer,Ms. Anita Reddy,USB drive bulk
+TP-Link WiFi Router,1,3000,2000,3000,2025-10-19,Cash,Mr. Rohit Verma,Networking equipment
+Netgear WiFi Router,1,4000,2500,4000,2025-10-19,Credit Card,Ms. Sneha Joshi,Router upgrade
+D-Link WiFi Extender,2,2000,1200,4000,2025-10-19,UPI,Mr. Karan Malhotra,WiFi extender
+Mi WiFi Router,3,2500,1500,7500,2025-10-19,Bank Transfer,Ms. Meera Iyer,Router bulk
+Logitech C920 Webcam,2,6000,4000,12000,2025-10-19,Cash,Mr. Suresh Yadav,Webcam bulk
+Razer Kiyo Webcam,2,8000,5000,16000,2025-10-19,Credit Card,Ms. Kavita Singh,Gaming webcam
+Sony Alpha Webcam,1,12000,8000,12000,2025-10-19,UPI,Mr. Arjun Sharma,Professional webcam
+Blue Yeti Microphone,2,12000,8000,24000,2025-10-19,Bank Transfer,Ms. Pooja Agarwal,Podcast microphone
+HyperX QuadCast Microphone,2,10000,6500,20000,2025-10-19,Cash,Mr. Ravi Kumar,Gaming microphone
+Rode PodMic Microphone,1,8000,5000,8000,2025-10-19,Credit Card,Ms. Priya Sharma,Podcast equipment
+Herman Miller Aeron Chair,1,120000,95000,120000,2025-10-19,UPI,Mr. Amit Patel,Premium office chair
+Steelcase Leap Chair,1,80000,60000,80000,2025-10-19,Bank Transfer,Ms. Deepika Singh,Office chair
+IKEA Markus Chair,3,15000,10000,45000,2025-10-19,Cash,Mr. Vikram Gupta,Office furniture
+Amazon Basics Office Chair,4,8000,5000,32000,2025-10-19,Credit Card,Ms. Anita Reddy,Budget office chair
+IKEA Bekant Desk,1,12000,8000,12000,2025-10-19,UPI,Mr. Rohit Verma,Office desk
+Amazon Basics Desk,2,6000,4000,12000,2025-10-19,Bank Transfer,Ms. Sneha Joshi,Desk bulk
+FlexiSpot Standing Desk,1,25000,18000,25000,2025-10-19,Cash,Mr. Karan Malhotra,Standing desk
+BenQ Monitor Light Bar,2,8000,5000,16000,2025-10-19,Credit Card,Ms. Meera Iyer,Monitor lighting
+Philips Hue Light Strip,3,6000,4000,18000,2025-10-19,UPI,Mr. Suresh Yadav,Smart lighting
+Nanoleaf Light Panels,1,12000,8000,12000,2025-10-19,Bank Transfer,Ms. Kavita Singh,Smart lighting
+LIFX Smart Bulb,5,3000,2000,15000,2025-10-19,Cash,Mr. Arjun Sharma,Smart bulb bulk
+Amazon Echo Dot,6,4000,2500,24000,2025-10-19,Credit Card,Ms. Pooja Agarwal,Smart speakers
+Google Nest Mini,5,3500,2200,17500,2025-10-19,UPI,Mr. Ravi Kumar,Smart speaker bulk
+Apple HomePod Mini,3,10000,7000,30000,2025-10-19,Bank Transfer,Ms. Priya Sharma,Smart speaker
+Amazon Echo Show 8,1,12000,8000,12000,2025-10-19,Cash,Mr. Amit Patel,Smart display
+Google Nest Hub,2,8000,5000,16000,2025-10-19,Credit Card,Ms. Deepika Singh,Smart hub
+Ring Video Doorbell,1,15000,10000,15000,2025-10-19,UPI,Mr. Vikram Gupta,Security system
+Arlo Security Camera,1,18000,12000,18000,2025-10-19,Bank Transfer,Ms. Anita Reddy,Security camera
+Wyze Security Camera,4,3000,1800,12000,2025-10-19,Cash,Mr. Rohit Verma,Security camera bulk
+TP-Link Smart Plug,4,1500,800,6000,2025-10-19,Credit Card,Ms. Sneha Joshi,Smart home
+Philips Hue Smart Plug,3,2500,1500,7500,2025-10-19,UPI,Mr. Karan Malhotra,Smart plug
+Nest Learning Thermostat,1,18000,12000,18000,2025-10-19,Bank Transfer,Ms. Meera Iyer,Smart thermostat
+Ecobee Smart Thermostat,1,15000,10000,15000,2025-10-19,Cash,Mr. Suresh Yadav,Home automation
+Roomba i7+ Robot Vacuum,1,45000,35000,45000,2025-10-19,Credit Card,Ms. Kavita Singh,Robot vacuum
+Dyson V15 Detect Vacuum,1,35000,25000,35000,2025-10-19,UPI,Mr. Arjun Sharma,Premium vacuum
+Shark Navigator Vacuum,1,15000,10000,15000,2025-10-19,Bank Transfer,Ms. Pooja Agarwal,Vacuum cleaner
+Instant Pot Duo,2,8000,5000,16000,2025-10-19,Cash,Mr. Ravi Kumar,Kitchen appliances
+Ninja Food Processor,1,12000,8000,12000,2025-10-19,Credit Card,Ms. Priya Sharma,Cooking equipment
+Vitamix Blender,1,25000,18000,25000,2025-10-19,UPI,Mr. Amit Patel,Premium blender
+KitchenAid Stand Mixer,1,35000,25000,35000,2025-10-19,Bank Transfer,Ms. Deepika Singh,Kitchen mixer
+Breville Espresso Machine,1,45000,35000,45000,2025-10-19,Cash,Mr. Vikram Gupta,Coffee machine
+De'Longhi Coffee Maker,1,15000,10000,15000,2025-10-19,Credit Card,Ms. Anita Reddy,Coffee maker
+Keurig Coffee Maker,2,8000,5000,16000,2025-10-19,UPI,Mr. Rohit Verma,Coffee machine bulk
+Philips Air Fryer,2,12000,8000,24000,2025-10-19,Bank Transfer,Ms. Sneha Joshi,Air fryer bulk
+Ninja Air Fryer,1,10000,6500,10000,2025-10-19,Cash,Mr. Karan Malhotra,Kitchen appliance
+Cuisinart Toaster Oven,2,6000,4000,12000,2025-10-19,Credit Card,Ms. Meera Iyer,Toaster oven
+Hamilton Beach Slow Cooker,3,4000,2500,12000,2025-10-19,UPI,Mr. Suresh Yadav,Slow cooker bulk
+Crock-Pot Slow Cooker,2,3500,2200,7000,2025-10-19,Bank Transfer,Ms. Kavita Singh,Cooking appliance
+Zojirushi Rice Cooker,1,8000,5000,8000,2025-10-19,Cash,Mr. Arjun Sharma,Rice cooker
+Tiger Rice Cooker,2,6000,4000,12000,2025-10-19,Credit Card,Ms. Pooja Agarwal,Rice cooker bulk
+Panasonic Rice Cooker,2,5000,3000,10000,2025-10-19,UPI,Mr. Ravi Kumar,Rice cooker sale
+Oral-B Electric Toothbrush,4,4000,2500,16000,2025-10-19,Bank Transfer,Ms. Priya Sharma,Dental care bulk
+Philips Sonicare Toothbrush,3,6000,4000,18000,2025-10-19,Cash,Mr. Amit Patel,Electric toothbrush
+Braun Electric Shaver,2,8000,5000,16000,2025-10-19,Credit Card,Ms. Deepika Singh,Electric shaver
+Philips Electric Shaver,2,10000,6500,20000,2025-10-19,UPI,Mr. Vikram Gupta,Personal care
+Dyson Hair Dryer,1,18000,12000,18000,2025-10-19,Bank Transfer,Ms. Anita Reddy,Hair dryer
+Revlon Hair Dryer,4,4000,2500,16000,2025-10-19,Cash,Mr. Rohit Verma,Hair dryer bulk
+Conair Hair Straightener,5,3000,1800,15000,2025-10-19,Credit Card,Ms. Sneha Joshi,Hair styling
+BaByliss Hair Curler,3,2500,1500,7500,2025-10-19,UPI,Mr. Karan Malhotra,Hair curling
+Fitbit Charge 5,3,12000,8000,36000,2025-10-19,Bank Transfer,Ms. Meera Iyer,Fitness tracker bulk
+Garmin Venu 2,2,18000,12000,36000,2025-10-19,Cash,Mr. Suresh Yadav,Advanced fitness tracker
+Polar Ignite 3,2,15000,10000,30000,2025-10-19,Credit Card,Ms. Kavita Singh,Fitness tracker
+Xiaomi Mi Band 7,8,3000,1800,24000,2025-10-19,UPI,Mr. Arjun Sharma,Fitness band bulk
+Amazfit Band 7,6,2500,1500,15000,2025-10-19,Bank Transfer,Ms. Pooja Agarwal,Fitness tracker
+Peloton Bike,1,150000,120000,150000,2025-10-19,Cash,Mr. Ravi Kumar,Exercise equipment
+NordicTrack Treadmill,1,120000,95000,120000,2025-10-19,Credit Card,Ms. Priya Sharma,Treadmill
+Bowflex Adjustable Dumbbells,1,45000,35000,45000,2025-10-19,UPI,Mr. Amit Patel,Home gym
+TRX Suspension Trainer,2,8000,5000,16000,2025-10-19,Bank Transfer,Ms. Deepika Singh,Fitness equipment
+Yoga Mat Premium,8,2000,1200,16000,2025-10-19,Cash,Mr. Vikram Gupta,Yoga accessories
+Resistance Bands Set,6,1500,800,9000,2025-10-19,Credit Card,Ms. Anita Reddy,Exercise equipment
+Foam Roller,10,1200,700,12000,2025-10-19,UPI,Mr. Rohit Verma,Recovery equipment
+Massage Gun,2,8000,5000,16000,2025-10-19,Bank Transfer,Ms. Sneha Joshi,Massage equipment
+Water Bottle Insulated,15,800,400,12000,2025-10-19,Cash,Mr. Karan Malhotra,Hydration products
+Stanley Water Bottle,10,1200,700,12000,2025-10-19,Credit Card,Ms. Meera Iyer,Water bottle bulk
+Contigo Water Bottle,10,600,350,6000,2025-10-19,UPI,Mr. Suresh Yadav,Water bottle sale
+Yeti Water Bottle,8,2000,1200,16000,2025-10-19,Bank Transfer,Ms. Kavita Singh,Premium water bottle
+

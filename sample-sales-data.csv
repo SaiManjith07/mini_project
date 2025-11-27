@@ -1,0 +1,163 @@
+productName,quantitySold,sellingPrice,costPrice,totalRevenue,date,paymentMode,customerName,notes
+Samsung Galaxy S24 Ultra,2,120000,95000,240000,2025-10-20,Cash,John Smith,Corporate purchase
+iPhone 15 Pro Max,1,135000,110000,135000,2025-10-20,Card,Sarah Johnson,Individual sale
+OnePlus 12 Pro,3,75000,60000,225000,2025-10-20,UPI,Mike Wilson,Bulk order
+MacBook Air M3,1,95000,80000,95000,2025-10-20,Bank Transfer,Lisa Brown,Office upgrade
+MacBook Pro M3 Pro,1,180000,150000,180000,2025-10-20,Cash,David Lee,Premium customer
+Dell XPS 13,2,120000,95000,240000,2025-10-20,Card,Emma Davis,Corporate order
+HP Pavilion Plus,1,75000,60000,75000,2025-10-20,UPI,Alex Chen,Student discount
+Lenovo ThinkPad X1,1,110000,90000,110000,2025-10-20,Bank Transfer,Maria Garcia,Business purchase
+ASUS ROG Strix G15,1,95000,75000,95000,2025-10-20,Cash,James Wilson,Gaming enthusiast
+MSI Gaming Laptop,1,85000,70000,85000,2025-10-20,Card,Sophie Brown,Gaming setup
+iPad Air M2,2,55000,45000,110000,2025-10-20,UPI,Tom Anderson,Educational purchase
+iPad Pro M2,1,85000,70000,85000,2025-10-20,Bank Transfer,Anna Taylor,Professional use
+Samsung Galaxy Tab S9,1,65000,50000,65000,2025-10-20,Cash,Robert Kim,Tablet upgrade
+Lenovo Tab P11 Pro,2,35000,25000,70000,2025-10-20,Card,Jessica White,Family purchase
+Sony WH-1000XM5 Headphones,3,25000,18000,75000,2025-10-20,UPI,Michael Brown,Audio equipment
+AirPods Pro 2,4,25000,20000,100000,2025-10-20,Bank Transfer,Emily Johnson,Wireless earbuds
+Samsung Galaxy Buds Pro,2,18000,12000,36000,2025-10-20,Cash,Daniel Lee,Samsung ecosystem
+OnePlus Buds Pro 2,3,12000,8000,36000,2025-10-20,Card,Olivia Davis,OnePlus user
+Boat Airdopes 131,5,1500,800,7500,2025-10-20,UPI,Ryan Wilson,Budget earbuds
+JBL Tune 760NC Headphones,2,8000,5000,16000,2025-10-20,Bank Transfer,Sophia Chen,Music lover
+Samsung 55" QLED TV,1,85000,70000,85000,2025-10-20,Cash,William Taylor,Home entertainment
+LG 65" OLED TV,1,120000,100000,120000,2025-10-20,Card,Isabella Anderson,Premium TV
+Sony 43" Smart TV,2,45000,35000,90000,2025-10-20,UPI,Christopher Martinez,Smart TV setup
+OnePlus 50" Smart TV,1,35000,25000,35000,2025-10-20,Bank Transfer,Amanda Thompson,OnePlus TV
+Mi 32" Smart TV,3,18000,12000,54000,2025-10-20,Cash,Kevin Rodriguez,Xiaomi ecosystem
+Samsung Front Load Washing Machine,1,45000,35000,45000,2025-10-20,Card,Jennifer Garcia,Home appliance
+LG Top Load Washing Machine,1,35000,25000,35000,2025-10-20,UPI,Brian Wilson,Washing machine
+Whirlpool Semi-Automatic Washing Machine,2,18000,12000,36000,2025-10-20,Bank Transfer,Michelle Brown,Laundry solution
+Samsung Frost-Free Refrigerator,1,55000,45000,55000,2025-10-20,Cash,Andrew Davis,Kitchen upgrade
+LG Side-by-Side Refrigerator,1,75000,60000,75000,2025-10-20,Card,Rachel Miller,Premium refrigerator
+Haier Single Door Refrigerator,2,25000,18000,50000,2025-10-20,UPI,Thomas Anderson,Compact fridge
+Samsung Microwave Oven,3,18000,12000,54000,2025-10-20,Bank Transfer,Laura Thompson,Kitchen appliances
+LG Convection Microwave,2,25000,18000,50000,2025-10-20,Cash,Mark Johnson,Convection cooking
+Panasonic Microwave Oven,1,15000,10000,15000,2025-10-20,Card,Nicole White,Basic microwave
+Samsung Air Conditioner 1.5 Ton,1,35000,25000,35000,2025-10-20,UPI,Steven Lee,Cooling solution
+LG Air Conditioner 1 Ton,2,28000,20000,56000,2025-10-20,Bank Transfer,Ashley Brown,AC installation
+Daikin Air Conditioner 2 Ton,1,45000,35000,45000,2025-10-20,Cash,Matthew Wilson,Premium AC
+Philips Air Purifier,4,12000,8000,48000,2025-10-20,Card,Samantha Davis,Air quality
+Dyson Vacuum Cleaner,1,25000,18000,25000,2025-10-20,UPI,Jonathan Garcia,Premium vacuum
+Eureka Forbes Vacuum Cleaner,2,8000,5000,16000,2025-10-20,Bank Transfer,Stephanie Martinez,Cleaning equipment
+Samsung Smart Watch Galaxy Watch 6,3,25000,18000,75000,2025-10-20,Cash,Benjamin Anderson,Smartwatch collection
+Apple Watch Series 9,2,35000,28000,70000,2025-10-20,Card,Victoria Taylor,Apple ecosystem
+OnePlus Watch 2,2,15000,10000,30000,2025-10-20,UPI,Alexander Brown,OnePlus watch
+Amazfit GTR 4,3,12000,8000,36000,2025-10-20,Bank Transfer,Gabrielle Wilson,Fitness tracking
+Fire-Boltt Smart Watch,5,3000,1500,15000,2025-10-20,Cash,Nathan Davis,Budget smartwatch
+Canon EOS R5 Camera,1,250000,200000,250000,2025-10-20,Card,Isabella Johnson,Professional camera
+Sony A7 IV Camera,1,180000,150000,180000,2025-10-20,UPI,Ethan Miller,Mirrorless camera
+Nikon Z6 II Camera,1,150000,120000,150000,2025-10-20,Bank Transfer,Maya Garcia,Photography equipment
+GoPro Hero 12,2,45000,35000,90000,2025-10-20,Cash,Lucas Thompson,Action camera
+DJI Mini 4 Pro Drone,1,120000,95000,120000,2025-10-20,Card,Zoe Anderson,Drone photography
+DJI Air 3 Drone,1,150000,120000,150000,2025-10-20,UPI,Jackson White,Aerial photography
+Sony PlayStation 5,2,55000,45000,110000,2025-10-20,Bank Transfer,Ava Brown,Gaming console
+Microsoft Xbox Series X,1,50000,40000,50000,2025-10-20,Cash,Liam Davis,Xbox gaming
+Nintendo Switch OLED,3,35000,28000,105000,2025-10-20,Card,Chloe Wilson,Nintendo gaming
+Steam Deck,1,45000,35000,45000,2025-10-20,UPI,Mason Taylor,Portable gaming
+Logitech MX Master 3S Mouse,4,8000,5000,32000,2025-10-20,Bank Transfer,Harper Garcia,Productivity mouse
+Razer DeathAdder V3 Mouse,3,6000,4000,18000,2025-10-20,Cash,Owen Anderson,Gaming mouse
+Corsair K70 RGB Keyboard,2,12000,8000,24000,2025-10-20,Card,Evelyn Brown,Mechanical keyboard
+Keychron K8 Keyboard,3,8000,5000,24000,2025-10-20,UPI,Sebastian Wilson,Wireless keyboard
+Samsung 27" Monitor,2,25000,18000,50000,2025-10-20,Bank Transfer,Scarlett Davis,Monitor setup
+LG 24" Monitor,3,18000,12000,54000,2025-10-20,Cash,Henry Thompson,Display upgrade
+ASUS 32" Gaming Monitor,1,35000,25000,35000,2025-10-20,Card,Luna Garcia,Gaming monitor
+Dell UltraSharp 27" Monitor,2,30000,22000,60000,2025-10-20,UPI,Grayson Wilson,Professional monitor
+JBL Charge 5 Speaker,5,12000,8000,60000,2025-10-20,Bank Transfer,Penelope Anderson,Portable speaker
+Sony SRS-XB43 Speaker,3,15000,10000,45000,2025-10-20,Cash,Carter Brown,Bass speaker
+Bose SoundLink Speaker,2,18000,12000,36000,2025-10-20,Card,Maya Davis,Premium audio
+Marshall Acton III Speaker,2,25000,18000,50000,2025-10-20,UPI,Leo Wilson,Retro speaker
+Anker PowerCore 20000 Power Bank,6,3000,1800,18000,2025-10-20,Bank Transfer,Layla Garcia,Power solution
+Mi Power Bank 3i,5,2000,1200,10000,2025-10-20,Cash,Jaxon Anderson,Xiaomi power bank
+Samsung Wireless Power Bank,3,4000,2500,12000,2025-10-20,Card,Nova Brown,Wireless charging
+Ambrane Power Bank,4,1500,800,6000,2025-10-20,UPI,Kai Wilson,Budget power bank
+Belkin Wireless Charger,4,2500,1500,10000,2025-10-20,Bank Transfer,Zara Davis,Wireless charger
+Anker Wireless Charger,5,2000,1200,10000,2025-10-20,Cash,Asher Thompson,Anker charging
+Samsung Wireless Charger,3,3000,1800,9000,2025-10-20,Card,Aria Wilson,Samsung charger
+Apple MagSafe Charger,2,4000,2500,8000,2025-10-20,UPI,Ezra Garcia,MagSafe charging
+Spigen Phone Case iPhone 15,8,1500,800,12000,2025-10-20,Bank Transfer,Lily Anderson,iPhone protection
+OtterBox Phone Case Samsung,6,2000,1200,12000,2025-10-20,Cash,Atlas Brown,Samsung protection
+Ringke Phone Case OnePlus,7,1200,700,8400,2025-10-20,Card,Skylar Davis,OnePlus case
+ESR Phone Case Xiaomi,9,800,400,7200,2025-10-20,UPI,River Wilson,Xiaomi protection
+Tempered Glass Screen Protector,15,300,150,4500,2025-10-20,Bank Transfer,Sage Thompson,Screen protection
+Privacy Screen Protector,12,500,300,6000,2025-10-20,Cash,Phoenix Anderson,Privacy protection
+Blue Light Screen Protector,10,400,200,4000,2025-10-20,Card,Rowan Garcia,Eye protection
+SanDisk 128GB MicroSD Card,8,1200,800,9600,2025-10-20,UPI,Sage Wilson,Storage solution
+Samsung 256GB MicroSD Card,5,2000,1200,10000,2025-10-20,Bank Transfer,Indigo Brown,High capacity storage
+Kingston 64GB USB Drive,6,800,500,4800,2025-10-20,Cash,Cedar Davis,USB storage
+SanDisk 128GB USB Drive,4,1200,800,4800,2025-10-20,Card,Orion Thompson,USB solution
+TP-Link WiFi Router,3,3000,2000,9000,2025-10-20,UPI,Marigold Wilson,Network equipment
+Netgear WiFi Router,2,4000,2500,8000,2025-10-20,Bank Transfer,Cypress Anderson,Router upgrade
+D-Link WiFi Extender,3,2000,1200,6000,2025-10-20,Cash,Juniper Garcia,WiFi extension
+Mi WiFi Router,4,2500,1500,10000,2025-10-20,Card,Basil Davis,Xiaomi router
+Logitech C920 Webcam,5,6000,4000,30000,2025-10-20,UPI,Sage Wilson,Video conferencing
+Razer Kiyo Webcam,3,8000,5000,24000,2025-10-20,Bank Transfer,River Brown,Gaming webcam
+Sony Alpha Webcam,2,12000,8000,24000,2025-10-20,Cash,Luna Anderson,Professional webcam
+Blue Yeti Microphone,4,12000,8000,48000,2025-10-20,Card,Atlas Garcia,Podcasting mic
+HyperX QuadCast Microphone,3,10000,6500,30000,2025-10-20,UPI,Phoenix Wilson,Gaming microphone
+Rode PodMic Microphone,2,8000,5000,16000,2025-10-20,Bank Transfer,Sage Davis,Podcast equipment
+Herman Miller Aeron Chair,1,120000,95000,120000,2025-10-20,Cash,Rowan Thompson,Premium office chair
+Steelcase Leap Chair,1,80000,60000,80000,2025-10-20,Card,Indigo Anderson,Ergonomic chair
+IKEA Markus Chair,2,15000,10000,30000,2025-10-20,UPI,Cedar Wilson,Budget office chair
+Amazon Basics Office Chair,3,8000,5000,24000,2025-10-20,Bank Transfer,Orion Brown,Basic chair
+IKEA Bekant Desk,2,12000,8000,24000,2025-10-20,Cash,Marigold Davis,Office desk
+Amazon Basics Desk,3,6000,4000,18000,2025-10-20,Card,Cypress Thompson,Basic desk
+FlexiSpot Standing Desk,1,25000,18000,25000,2025-10-20,UPI,Juniper Wilson,Standing desk
+BenQ Monitor Light Bar,4,8000,5000,32000,2025-10-20,Bank Transfer,Basil Anderson,Monitor lighting
+Philips Hue Light Strip,3,6000,4000,18000,2025-10-20,Cash,Sage Garcia,Smart lighting
+Nanoleaf Light Panels,2,12000,8000,24000,2025-10-20,Card,River Wilson,Decorative lighting
+LIFX Smart Bulb,5,3000,2000,15000,2025-10-20,UPI,Luna Brown,Smart bulbs
+Amazon Echo Dot,6,4000,2500,24000,2025-10-20,Bank Transfer,Atlas Davis,Smart speaker
+Google Nest Mini,5,3500,2200,17500,2025-10-20,Cash,Phoenix Thompson,Google assistant
+Apple HomePod Mini,3,10000,7000,30000,2025-10-20,Card,Sage Wilson,Apple speaker
+Amazon Echo Show 8,2,12000,8000,24000,2025-10-20,UPI,Rowan Anderson,Smart display
+Google Nest Hub,2,8000,5000,16000,2025-10-20,Bank Transfer,Indigo Garcia,Google display
+Ring Video Doorbell,2,15000,10000,30000,2025-10-20,Cash,Cedar Wilson,Security doorbell
+Arlo Security Camera,1,18000,12000,18000,2025-10-20,Card,Orion Brown,Security camera
+Wyze Security Camera,4,3000,1800,12000,2025-10-20,UPI,Marigold Davis,Budget security
+TP-Link Smart Plug,5,1500,800,7500,2025-10-20,Bank Transfer,Cypress Thompson,Smart plug
+Philips Hue Smart Plug,3,2500,1500,7500,2025-10-20,Cash,Juniper Wilson,Smart outlet
+Nest Learning Thermostat,1,18000,12000,18000,2025-10-20,Card,Basil Anderson,Smart thermostat
+Ecobee Smart Thermostat,1,15000,10000,15000,2025-10-20,UPI,Sage Garcia,Thermostat upgrade
+Roomba i7+ Robot Vacuum,1,45000,35000,45000,2025-10-20,Bank Transfer,River Wilson,Robot vacuum
+Dyson V15 Detect Vacuum,1,35000,25000,35000,2025-10-20,Cash,Luna Brown,Premium vacuum
+Shark Navigator Vacuum,2,15000,10000,30000,2025-10-20,Card,Atlas Davis,Vacuum cleaner
+Instant Pot Duo,3,8000,5000,24000,2025-10-20,UPI,Phoenix Thompson,Pressure cooker
+Ninja Food Processor,2,12000,8000,24000,2025-10-20,Bank Transfer,Sage Wilson,Food processor
+Vitamix Blender,1,25000,18000,25000,2025-10-20,Cash,Rowan Anderson,High-end blender
+KitchenAid Stand Mixer,1,35000,25000,35000,2025-10-20,Card,Indigo Garcia,Stand mixer
+Breville Espresso Machine,1,45000,35000,45000,2025-10-20,UPI,Cedar Wilson,Espresso machine
+De'Longhi Coffee Maker,1,15000,10000,15000,2025-10-20,Bank Transfer,Orion Brown,Coffee maker
+Keurig Coffee Maker,2,8000,5000,16000,2025-10-20,Cash,Marigold Davis,Single-serve coffee
+Philips Air Fryer,3,12000,8000,36000,2025-10-20,Card,Cypress Thompson,Air fryer
+Ninja Air Fryer,2,10000,6500,20000,2025-10-20,UPI,Juniper Wilson,Air fryer
+Cuisinart Toaster Oven,3,6000,4000,18000,2025-10-20,Bank Transfer,Basil Anderson,Toaster oven
+Hamilton Beach Slow Cooker,4,4000,2500,16000,2025-10-20,Cash,Sage Garcia,Slow cooker
+Crock-Pot Slow Cooker,3,3500,2200,10500,2025-10-20,Card,River Wilson,Crock pot
+Zojirushi Rice Cooker,2,8000,5000,16000,2025-10-20,UPI,Luna Brown,Rice cooker
+Tiger Rice Cooker,3,6000,4000,18000,2025-10-20,Bank Transfer,Atlas Davis,Rice cooker
+Panasonic Rice Cooker,3,5000,3000,15000,2025-10-20,Cash,Phoenix Thompson,Rice cooker
+Oral-B Electric Toothbrush,5,4000,2500,20000,2025-10-20,Card,Sage Wilson,Electric toothbrush
+Philips Sonicare Toothbrush,4,6000,4000,24000,2025-10-20,UPI,Rowan Anderson,Sonic toothbrush
+Braun Electric Shaver,3,8000,5000,24000,2025-10-20,Bank Transfer,Indigo Garcia,Electric shaver
+Philips Electric Shaver,2,10000,6500,20000,2025-10-20,Cash,Cedar Wilson,Electric shaver
+Dyson Hair Dryer,2,18000,12000,36000,2025-10-20,Card,Orion Brown,Hair dryer
+Revlon Hair Dryer,3,4000,2500,12000,2025-10-20,UPI,Marigold Davis,Hair dryer
+Conair Hair Straightener,4,3000,1800,12000,2025-10-20,Bank Transfer,Cypress Thompson,Hair straightener
+BaByliss Hair Curler,3,2500,1500,7500,2025-10-20,Cash,Juniper Wilson,Hair curler
+Fitbit Charge 5,6,12000,8000,72000,2025-10-20,Card,Basil Anderson,Fitness tracker
+Garmin Venu 2,4,18000,12000,72000,2025-10-20,UPI,Sage Garcia,GPS watch
+Polar Ignite 3,3,15000,10000,45000,2025-10-20,Bank Transfer,River Wilson,Fitness watch
+Xiaomi Mi Band 7,8,3000,1800,24000,2025-10-20,Cash,Luna Brown,Fitness band
+Amazfit Band 7,6,2500,1500,15000,2025-10-20,Card,Atlas Davis,Fitness band
+Peloton Bike,1,150000,120000,150000,2025-10-20,UPI,Phoenix Thompson,Exercise bike
+NordicTrack Treadmill,1,120000,95000,120000,2025-10-20,Bank Transfer,Sage Wilson,Treadmill
+Bowflex Adjustable Dumbbells,1,45000,35000,45000,2025-10-20,Cash,Rowan Anderson,Adjustable weights
+TRX Suspension Trainer,2,8000,5000,16000,2025-10-20,Card,Indigo Garcia,Suspension trainer
+Yoga Mat Premium,8,2000,1200,16000,2025-10-20,UPI,Cedar Wilson,Yoga mat
+Resistance Bands Set,6,1500,800,9000,2025-10-20,Bank Transfer,Orion Brown,Resistance bands
+Foam Roller,5,1200,700,6000,2025-10-20,Cash,Marigold Davis,Foam roller
+Massage Gun,3,8000,5000,24000,2025-10-20,Card,Cypress Thompson,Massage gun
+Water Bottle Insulated,10,800,400,8000,2025-10-20,UPI,Juniper Wilson,Insulated bottle
+Stanley Water Bottle,7,1200,700,8400,2025-10-20,Bank Transfer,Basil Anderson,Stanley bottle
+Contigo Water Bottle,9,600,350,5400,2025-10-20,Cash,Sage Garcia,Contigo bottle
+Yeti Water Bottle,4,2000,1200,8000,2025-10-20,Card,River Wilson,Yeti bottle

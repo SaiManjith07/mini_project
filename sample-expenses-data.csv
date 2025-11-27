@@ -1,0 +1,26 @@
+category,amount,description,date,vendor,paymentMethod,imageUrl
+Office Supplies,150,Stationery and office materials,2025-10-20,Office Depot,Credit Card,https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400&h=300&fit=crop
+Marketing,500,Online advertising campaign,2025-10-20,Google Ads,Credit Card,https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop
+Utilities,200,Electricity bill,2025-10-20,Local Electric Co,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Rent,1200,Monthly office rent,2025-10-20,Property Management,Check,https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&h=300&fit=crop
+Software Licenses,300,Monthly software subscriptions,2025-10-19,Microsoft,Credit Card,https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=300&fit=crop
+Office Supplies,75,Printer paper and ink,2025-10-19,Staples,Credit Card,https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400&h=300&fit=crop
+Marketing,250,Social media advertising,2025-10-19,Facebook Ads,Credit Card,https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop
+Utilities,180,Internet service,2025-10-19,Comcast,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Insurance,150,Business insurance premium,2025-10-18,State Farm,Bank Transfer,https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=300&fit=crop
+Office Supplies,120,Cleaning supplies,2025-10-18,Janitorial Supply,Cash,https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400&h=300&fit=crop
+Marketing,400,Email marketing platform,2025-10-18,Mailchimp,Credit Card,https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop
+Utilities,220,Water bill,2025-10-18,City Water Dept,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Software Licenses,200,Cloud storage service,2025-10-17,Dropbox,Credit Card,https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=300&fit=crop
+Office Supplies,90,Office furniture repair,2025-10-17,Furniture Repair Co,Cash,https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400&h=300&fit=crop
+Marketing,350,Content creation tools,2025-10-17,Adobe,Credit Card,https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop
+Utilities,190,Gas bill,2025-10-17,Gas Company,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Insurance,75,Equipment insurance,2025-10-16,Equipment Insurance Co,Bank Transfer,https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=300&fit=crop
+Office Supplies,60,Kitchen supplies,2025-10-16,Restaurant Supply,Cash,https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400&h=300&fit=crop
+Marketing,300,Website hosting,2025-10-16,Hosting Provider,Credit Card,https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop
+Utilities,210,Trash collection,2025-10-16,Waste Management,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Software Licenses,150,Project management tool,2025-10-15,Asana,Credit Card,https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=300&fit=crop
+Office Supplies,110,First aid supplies,2025-10-15,Medical Supply,Cash,https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400&h=300&fit=crop
+Marketing,280,Print advertising,2025-10-15,Local Newspaper,Credit Card,https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop
+Utilities,195,Security system,2025-10-15,Security Company,Bank Transfer,https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=400&h=300&fit=crop
+Insurance,100,Professional liability,2025-10-14,Insurance Provider,Bank Transfer,https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400&h=300&fit=crop

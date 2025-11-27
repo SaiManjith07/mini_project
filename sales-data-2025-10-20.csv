@@ -1,0 +1,44 @@
+productName,quantitySold,sellingPrice,costPrice,totalRevenue,date,paymentMode,customerName,notes
+Samsung Galaxy S24 Ultra,3,120000,95000,360000,2025-10-20,Credit Card,Rajesh Kumar,Premium smartphone purchase
+iPhone 15 Pro Max,2,135000,110000,270000,2025-10-20,UPI,Priya Sharma,Corporate gift
+OnePlus 12 Pro,4,75000,60000,300000,2025-10-20,Cash,Amit Patel,Bulk order for office
+MacBook Air M3,1,95000,80000,95000,2025-10-20,Bank Transfer,Deepika Singh,Student laptop
+iPad Air M2,2,55000,45000,110000,2025-10-20,Credit Card,Vikram Gupta,Tablet for kids
+Sony WH-1000XM5 Headphones,5,25000,18000,125000,2025-10-20,UPI,Anita Reddy,Audio equipment bulk
+Samsung 55" QLED TV,1,85000,70000,85000,2025-10-20,Cash,Rohit Verma,Home entertainment
+AirPods Pro 2,8,25000,20000,200000,2025-10-20,Credit Card,Sneha Joshi,Accessories sale
+Samsung Galaxy Buds Pro,6,18000,12000,108000,2025-10-20,UPI,Karan Malhotra,Audio accessories
+LG 65" OLED TV,1,120000,100000,120000,2025-10-20,Bank Transfer,Meera Iyer,Premium TV purchase
+Samsung Front Load Washing Machine,2,45000,35000,90000,2025-10-20,Cash,Suresh Yadav,Home appliance
+Samsung Frost-Free Refrigerator,1,55000,45000,55000,2025-10-20,Credit Card,Kavita Singh,Kitchen upgrade
+Samsung Smart Watch Galaxy Watch 6,4,25000,18000,100000,2025-10-20,UPI,Arjun Sharma,Smartwatch collection
+Apple Watch Series 9,3,35000,28000,105000,2025-10-20,Cash,Pooja Agarwal,Premium smartwatch
+Canon EOS R5 Camera,1,250000,200000,250000,2025-10-20,Bank Transfer,Ravi Kumar,Professional camera
+Sony PlayStation 5,3,55000,45000,165000,2025-10-20,Credit Card,Akash Singh,Gaming console
+Microsoft Xbox Series X,2,50000,40000,100000,2025-10-20,UPI,Ritu Sharma,Gaming setup
+Logitech MX Master 3S Mouse,10,8000,5000,80000,2025-10-20,Cash,Manish Gupta,Office peripherals
+Corsair K70 RGB Keyboard,5,12000,8000,60000,2025-10-20,Credit Card,Shilpa Reddy,Gaming keyboard
+Samsung 27" Monitor,3,25000,18000,75000,2025-10-20,Bank Transfer,Raj Kumar,Monitor upgrade
+JBL Charge 5 Speaker,6,12000,8000,72000,2025-10-20,UPI,Sunita Patel,Portable speakers
+Anker PowerCore 20000 Power Bank,15,3000,1800,45000,2025-10-20,Cash,Vikash Singh,Power bank bulk
+Spigen Phone Case iPhone 15,20,1500,800,30000,2025-10-20,Credit Card,Neha Sharma,Phone accessories
+Tempered Glass Screen Protector,25,300,150,7500,2025-10-20,UPI,Rakesh Kumar,Screen protection
+SanDisk 128GB MicroSD Card,12,1200,800,14400,2025-10-20,Cash,Priya Gupta,Memory cards
+TP-Link WiFi Router,4,3000,2000,12000,2025-10-20,Bank Transfer,Amit Kumar,Networking equipment
+Logitech C920 Webcam,8,6000,4000,48000,2025-10-20,Credit Card,Sarita Singh,Video conferencing
+Blue Yeti Microphone,3,12000,8000,36000,2025-10-20,UPI,Rohit Agarwal,Audio recording
+Herman Miller Aeron Chair,1,120000,95000,120000,2025-10-20,Cash,Dr. Rajesh Iyer,Premium office chair
+IKEA Markus Chair,3,15000,10000,45000,2025-10-20,Credit Card,Anjali Verma,Office furniture
+Amazon Echo Dot,12,4000,2500,48000,2025-10-20,UPI,Suresh Kumar,Smart speakers
+Google Nest Mini,10,3500,2200,35000,2025-10-20,Bank Transfer,Kavita Reddy,Smart home setup
+Ring Video Doorbell,3,15000,10000,45000,2025-10-20,Cash,Ravi Sharma,Security system
+Philips Hue Light Strip,8,6000,4000,48000,2025-10-20,Credit Card,Meera Patel,Smart lighting
+Instant Pot Duo,6,8000,5000,48000,2025-10-20,UPI,Priya Kumar,Kitchen appliances
+Ninja Food Processor,4,12000,8000,48000,2025-10-20,Bank Transfer,Amit Singh,Cooking equipment
+Oral-B Electric Toothbrush,15,4000,2500,60000,2025-10-20,Cash,Sunita Gupta,Personal care
+Philips Sonicare Toothbrush,12,6000,4000,72000,2025-10-20,Credit Card,Raj Kumar,Dental care
+Fitbit Charge 5,8,12000,8000,96000,2025-10-20,UPI,Kavita Sharma,Fitness tracking
+Garmin Venu 2,5,18000,12000,90000,2025-10-20,Bank Transfer,Vikram Patel,Advanced fitness tracker
+Yoga Mat Premium,20,2000,1200,40000,2025-10-20,Cash,Anita Singh,Fitness accessories
+Resistance Bands Set,15,1500,800,22500,2025-10-20,Credit Card,Rohit Kumar,Exercise equipment
+Water Bottle Insulated,25,800,400,20000,2025-10-20,UPI,Deepika Reddy,Hydration products
